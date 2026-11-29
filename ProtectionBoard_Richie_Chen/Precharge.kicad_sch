@@ -1159,7 +1159,7 @@
 		(uuid "21f02317-3821-4556-afc8-893051a3f3c7")
 	)
 	(junction
-		(at 233.68 148.59)
+		(at 233.68 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f7ebe68-2377-4559-95f3-5a8252c86893")
@@ -1244,16 +1244,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 142.24) (xy 226.06 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dc6359f-6081-4954-987e-9dcaf37666f4")
-	)
-	(wire
-		(pts
 			(xy 236.22 66.04) (xy 236.22 62.23)
 		)
 		(stroke
@@ -1261,16 +1251,6 @@
 			(type default)
 		)
 		(uuid "4098c870-a916-4aff-b00a-3dd445f0ae70")
-	)
-	(wire
-		(pts
-			(xy 203.2 148.59) (xy 233.68 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42aa3c43-525b-4df8-9c6c-4d58a51a2410")
 	)
 	(wire
 		(pts
@@ -1284,7 +1264,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 154.94) (xy 233.68 157.48)
+			(xy 233.68 113.03) (xy 233.68 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1384,7 +1364,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 147.32) (xy 233.68 148.59)
+			(xy 233.68 105.41) (xy 233.68 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1394,23 +1374,13 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 106.68) (xy 203.2 106.68)
+			(xy 171.45 106.68) (xy 233.68 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "816f6b51-bc67-4068-ad91-086e60238630")
-	)
-	(wire
-		(pts
-			(xy 203.2 106.68) (xy 203.2 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "846de043-3a6c-4319-80a1-d11c0ef84b61")
 	)
 	(wire
 		(pts
@@ -1424,7 +1394,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 125.73) (xy 233.68 137.16)
+			(xy 233.68 83.82) (xy 233.68 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1464,7 +1434,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 100.33) (xy 209.55 100.33)
+			(xy 171.45 100.33) (xy 226.06 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1494,23 +1464,13 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 157.48) (xy 233.68 157.48)
+			(xy 236.22 115.57) (xy 233.68 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c09f5f2d-a0c3-4aa7-a54d-d4e6120b586a")
-	)
-	(wire
-		(pts
-			(xy 209.55 100.33) (xy 209.55 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c71b9178-9e80-4d35-9d03-7fb266842687")
 	)
 	(wire
 		(pts
@@ -1534,7 +1494,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 148.59) (xy 233.68 149.86)
+			(xy 233.68 106.68) (xy 233.68 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1565,7 +1525,7 @@
 	)
 	(hierarchical_label "precharge"
 		(shape passive)
-		(at 236.22 157.48 0)
+		(at 236.22 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1759,7 +1719,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 233.68 152.4 0)
+		(at 233.68 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1769,7 +1729,7 @@
 		(dnp no)
 		(uuid "3f8e6343-8d05-40c0-b6cb-39b32d7af17e")
 		(property "Reference" "R12"
-			(at 240.538 151.384 0)
+			(at 240.538 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1780,7 +1740,7 @@
 			)
 		)
 		(property "Value" "100 ohm"
-			(at 237.236 153.67 0)
+			(at 237.236 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1791,7 +1751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 152.4 0)
+			(at 233.68 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1802,7 +1762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 152.4 0)
+			(at 233.68 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1813,7 +1773,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 233.68 152.4 0)
+			(at 233.68 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1917,7 +1877,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 233.68 125.73 0)
+		(at 233.68 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1928,7 +1888,7 @@
 		(fields_autoplaced yes)
 		(uuid "51aa4d01-4555-401d-b8a2-fb9055f133ec")
 		(property "Reference" "#PWR028"
-			(at 233.68 129.54 0)
+			(at 233.68 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1939,7 +1899,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 233.68 120.65 0)
+			(at 233.68 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1949,7 +1909,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 125.73 0)
+			(at 233.68 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1960,7 +1920,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 125.73 0)
+			(at 233.68 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1971,7 +1931,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 233.68 125.73 0)
+			(at 233.68 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +2596,7 @@
 	)
 	(symbol
 		(lib_id "SMV_Custom:NVD5C668NLT4G")
-		(at 231.14 142.24 0)
+		(at 231.14 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2647,7 +2607,7 @@
 		(fields_autoplaced yes)
 		(uuid "fb1c12e9-fc7f-4e9e-9d96-1ccdb5b90c18")
 		(property "Reference" "Q2"
-			(at 237.49 140.9699 0)
+			(at 237.49 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2658,7 +2618,7 @@
 			)
 		)
 		(property "Value" "NVD5C668NLT4G"
-			(at 237.49 143.5099 0)
+			(at 237.49 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2669,7 +2629,7 @@
 			)
 		)
 		(property "Footprint" "SMV_ICs:DPAK_369C_2Lead_TabPin4"
-			(at 236.22 139.7 0)
+			(at 236.22 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2680,7 +2640,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nvd5c668nl-d.pdf"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2691,7 +2651,7 @@
 			)
 		)
 		(property "Description" "60 V, 49 A (Tc = 25 C), 8.9 mOhm logic-level N-channel power MOSFET, AEC-Q101, DPAK"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2702,7 +2662,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2713,7 +2673,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "NVD5C668NLT4G"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2684,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "NVD5C668NLT4GOSCT-ND"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2735,7 +2695,7 @@
 			)
 		)
 		(property "DigiKey_Link" "https://www.digikey.com/en/products/detail/onsemi/NVD5C668NLT4G/7066706"
-			(at 231.14 142.24 0)
+			(at 231.14 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

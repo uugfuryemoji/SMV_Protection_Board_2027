@@ -4339,6 +4339,10 @@
 		(uuid "48c1d1b7-a518-4ecd-aae6-9e65d98f0fde")
 	)
 	(no_connect
+		(at 97.79 129.54)
+		(uuid "4a86d0d0-7379-4be4-aa93-dd330ee697e5")
+	)
+	(no_connect
 		(at 97.79 154.94)
 		(uuid "4c46d2eb-e10a-44e1-b983-155c79f77e78")
 	)
@@ -4395,6 +4399,10 @@
 		(uuid "8abbfc0b-d55f-4aed-ba6e-d41d70d6dcf8")
 	)
 	(no_connect
+		(at 97.79 127)
+		(uuid "8c811519-6f56-4bbe-a521-f37ffad67b41")
+	)
+	(no_connect
 		(at 97.79 132.08)
 		(uuid "8d19abf6-117b-4092-9f3d-5500fc87bc83")
 	)
@@ -4445,6 +4453,10 @@
 	(no_connect
 		(at 97.79 157.48)
 		(uuid "e6d982a7-fedc-4ffb-8a59-a3fb0842f7cf")
+	)
+	(no_connect
+		(at 62.23 110.49)
+		(uuid "ed8fbb3d-6cc4-4a7d-a4f6-40dde8e41e86")
 	)
 	(no_connect
 		(at 27.94 176.53)
@@ -5838,7 +5850,7 @@
 		(dnp no)
 		(uuid "03dc4255-9719-40d6-b903-18e38b8f00d6")
 		(property "Reference" "R8"
-			(at 104.648 57.658 0)
+			(at 105.664 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5848,8 +5860,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15 kohm"
-			(at 100.33 59.944 0)
+		(property "Value" "22 kohm"
+			(at 103.378 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6162,7 +6174,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10 kohm"
+		(property "Value" "13 kohm"
 			(at 87.376 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +6534,7 @@
 		(dnp no)
 		(uuid "36791ed4-6a8f-4ff1-8b20-345ebf53c23b")
 		(property "Reference" "U8"
-			(at 116.586 59.944 0)
+			(at 119.634 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6532,7 +6544,7 @@
 			)
 		)
 		(property "Value" "MCP6561T-E/OT"
-			(at 117.856 62.23 0)
+			(at 120.904 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9033,7 +9045,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b7134ce1-ccee-4665-b9af-2cc61b36a12c")
 		(property "Reference" "R1"
 			(at 60.96 35.56 90)
@@ -9045,8 +9056,8 @@
 				)
 			)
 		)
-		(property "Value" "5 mohm"
-			(at 60.96 38.1 90)
+		(property "Value" "1 mohm (might need a resistor with low error)"
+			(at 62.484 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9350,10 +9361,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cb6dcd79-c9df-43bf-97ca-7bb21961dbbb")
 		(property "Reference" "U3"
-			(at 91.44 63.4298 0)
+			(at 83.82 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9363,7 +9373,7 @@
 			)
 		)
 		(property "Value" "INA240A1D"
-			(at 91.44 65.9698 0)
+			(at 83.82 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10156,7 +10166,7 @@
 		(dnp no)
 		(uuid "e18cc416-176e-48d8-8236-1e5962e23498")
 		(property "Reference" "R3"
-			(at 100.33 75.946 0)
+			(at 99.314 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10166,7 +10176,7 @@
 			)
 		)
 		(property "Value" "10 kohm"
-			(at 100.076 77.978 0)
+			(at 98.806 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10543,7 +10553,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "eed4a3a0-e145-45e8-89bc-28ed29489d10")
 		(property "Reference" "#PWR020"
 			(at 45.72 31.75 0)
@@ -10557,7 +10566,7 @@
 			)
 		)
 		(property "Value" "+48V"
-			(at 45.72 40.64 0)
+			(at 41.656 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
