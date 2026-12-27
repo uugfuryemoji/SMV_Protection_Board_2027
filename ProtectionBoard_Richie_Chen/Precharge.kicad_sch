@@ -1264,7 +1264,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 113.03) (xy 233.68 115.57)
+			(xy 233.68 121.92) (xy 233.68 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1464,7 +1464,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 115.57) (xy 233.68 115.57)
+			(xy 236.22 129.54) (xy 233.68 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1494,7 +1494,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 106.68) (xy 233.68 107.95)
+			(xy 233.68 106.68) (xy 233.68 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1525,7 +1525,7 @@
 	)
 	(hierarchical_label "precharge"
 		(shape passive)
-		(at 236.22 115.57 0)
+		(at 236.22 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1719,7 +1719,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 233.68 110.49 0)
+		(at 233.68 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1729,7 +1729,7 @@
 		(dnp no)
 		(uuid "3f8e6343-8d05-40c0-b6cb-39b32d7af17e")
 		(property "Reference" "R12"
-			(at 240.538 109.474 0)
+			(at 240.538 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1740,7 +1740,7 @@
 			)
 		)
 		(property "Value" "100 ohm"
-			(at 237.236 111.76 0)
+			(at 237.236 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1751,7 +1751,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 110.49 0)
+			(at 233.68 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1762,7 +1762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 110.49 0)
+			(at 233.68 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1773,7 +1773,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 233.68 110.49 0)
+			(at 233.68 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,10 +2041,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "90f348e6-7dc2-4bf1-9143-1d1a586db36c")
 		(property "Reference" "U1"
-			(at 160.02 59.69 0)
+			(at 160.02 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2053,8 +2052,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 160.02 73.66 0)
+		(property "Value" "LM74502-Q1"
+			(at 160.528 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2295,10 +2294,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b3cdc4bf-2b83-4247-8dc1-278d44d0e461")
 		(property "Reference" "U6"
-			(at 161.29 95.25 0)
+			(at 161.29 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2307,8 +2305,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 161.29 109.22 0)
+		(property "Value" "LM74502-Q1"
+			(at 161.29 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

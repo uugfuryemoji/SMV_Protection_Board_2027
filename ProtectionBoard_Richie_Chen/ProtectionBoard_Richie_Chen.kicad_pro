@@ -639,7 +639,7 @@
         "uuid": "6e0b75fb-64ea-4c42-91ff-cf87e008c29c"
       }
     ],
-    "used_designators": "#PWR1-37,C1-9,J1-4,Q1-3,R1-14,THISMOSFETWILLBLOWUPFINDANEWONE1,U1-8",
+    "used_designators": "#PWR1-37,C1-11,J1-6,Q1-3,R1-14,SW1,THISMOSFETWILLBLOWUPFINDANEWONE1,U1-8",
     "variants": []
   },
   "sheets": [
